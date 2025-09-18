@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>CRUD BFD | Cadastrar Produto</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body class="body">
+   <div class="header-container">
+        <header class="header container">
+            <h1>SITE CRUD - BFD</h1>
+            <nav class="navigation-menu">
+                <ul class="links">
+                    <li><a href="../index.html">HOME</a></li>
+                    <li><a href="./">CADASTRAR PRODUTO</a></li>
+                    <li><a href="../pages/table.html">VER PRODUTOS</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+
+     <div class="form-container container">
+            <div class="tittle">
+                <h1>CADASTRAR PRODUTO</h1>
+            </div>
+            <form action="#" class="form">
+                <input type="text" id="productName" placeholder="Nome do Produto" class="inputProduct" required>
+                <input type="number" id="productQuantity" placeholder="Quantidade" class="inputProduct" required>
+                <input type="number" step="0.01" id="productPrice" placeholder="Preço" class="inputProduct" required>
+
+                  <select id="productCategory" required>
+                    <option value="" disabled selected>Selecione a categoria</option>
+                    <option value="food">Alimento</option>
+                    <option value="drink">Bebida</option>
+                    <option value="hygiene">Higiene</option>
+                </select>
+
+                <select id="productOrigin" required>
+                    <option value="" disabled selected>Origem</option>
+                    <option value="national">Nacional</option>
+                    <option value="imported">Importado</option>
+                </select>
+
+                <input type="text" placeholder="Lote" id="productBatch" class="inputProduct" required>
+                <input type="date" id="productValidity" required>
+                <button class="buttons" onclick="registerProduct()">CADASTRAR</button>
+            </form>
+        </div>
+
+        <footer>
+            <p>© 2025 BFD. Feito por Aislan.</p>
+        </footer>
+        <script src="../script.js"></script>
+</body>
+</html>

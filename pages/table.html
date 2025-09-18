@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>CRUD BFD | Produtos</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body class="body">
+    <div id="editModal" class="modal" style="">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <form class="form" id="editForm" onsubmit="saveEdit(event)">
+                <input type="text" id="editProductName" placeholder="Nome do Produto" required>
+                <input type="number" id="editProductQuantity" placeholder="Quantidade" required>
+                <input type="number" step="0.01" id="editProductPrice" placeholder="Preço" required>
+                <select id="editProductCategory" required>
+                    <option value="food">Alimento</option>
+                    <option value="drink">Bebida</option>
+                    <option value="hygiene">Higiene</option>
+                </select>
+                <select id="editProductOrigin" required>
+                    <option value="national">Nacional</option>
+                    <option value="imported">Importado</option>
+                </select>
+                <input type="text" id="editProductBatch" placeholder="Lote" required>
+                <input type="date" id="editProductValidity" required>
+                <button class="buttons" type="submit">Salvar</button>   
+            </form>
+        </div>
+</div>
+    <div class="header-container">
+        <header class="header container">
+            <h1>SITE CRUD - BFD</h1>
+            <nav class="navigation-menu">
+                <ul class="links">
+                    <li><a href="../index.html">HOME</a></li>
+                    <li><a href="form.html">CADASTRAR PRODUTO</a></li>
+                    <li><a href="table.html">VER PRODUTOS</a></li>
+                </ul>
+            </nav>
+            <button class="button" onclick="updateTable()">Atualizar Tabela</button>
+        </header>
+    </div>
+    <div class="table-container container">
+           <table class="table">
+            <tr>
+                <th>ID</th>
+                <th>NOME</th>
+                <th>QUANTIDADE</th>
+                <th>PREÇO</th>
+                <th>CATEGORIA</th>
+                <th>ORIGEM</th>
+                <th>LOTE</th>
+                <th>DATA DE VALIDADE</th>
+                <TH>DATA DE CADASTRO</TH>
+                <th>AÇÕES</th>
+            </tr>
+            <tbody class="tbody">
+            </tbody>
+           </table>
+        </div>
+        <footer>
+            <p>© 2025 BFD. Feito por Aislan.</p>
+        </footer>
+        <script src="../script.js"></script>
+</body>
+</html>
