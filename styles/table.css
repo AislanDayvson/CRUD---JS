@@ -111,3 +111,66 @@
     from { transform: translateY(-40px); opacity: 0; }
     to   { transform: translateY(0); opacity: 1; }
 }
+
+
+@media (max-width: 1024px) {
+  .table-container {
+    padding: 15px;
+    margin-top: 40px;
+  }
+
+  .form-container {
+    padding: 15px;
+  }
+
+  .form input,
+  .form select {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .form .button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 1.2rem;
+  }
+
+  .form-container h1 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  .form input,
+  .form select {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .buttons {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+}
